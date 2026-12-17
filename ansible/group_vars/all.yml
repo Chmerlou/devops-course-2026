@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/chmerlou/devops-ci-app"
+app_tag: "9da09d0be2accced625b6ad07c69e54d4a1163b3"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
